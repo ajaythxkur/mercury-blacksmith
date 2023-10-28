@@ -1,0 +1,282 @@
+.home-section {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.9)), url("/images/banner.png");
+  background-position: center center;
+  background-size: cover;
+  overflow: hidden;
+  min-height: 79vh;
+  display: flex;
+  align-items: center;
+  padding: 70px 0px;
+
+  .main-swiper {
+    .swiper-button-next {
+      color: var(--white);
+    }
+
+    .swiper-button-prev {
+      color: var(--white);
+    }
+  }
+
+  .immutable-banner-right {
+    .immutable-box {
+      height: 300px;
+      width: 300px;
+      background-position: center;
+      background-size: contain;
+      border: 7px solid transparent;
+      transition: all 1s;
+
+      &:hover {
+        border-color: var(--white) !important;
+
+        .immutable-banner-left {
+          h1 {
+            border-bottom: 2px solid var(--white);
+          }
+        }
+      }
+    }
+  }
+
+  .immutable-banner-left {
+    h1 {
+      color: var(--white);
+      font-weight: 700;
+      font-size: 50px;
+    }
+
+    p {
+      color: var(--white);
+      font-size: 20px;
+    }
+
+    a {
+      font-size: 18px;
+      font-weight: 700;
+
+      .btn {
+        color: var(--white);
+        border-color: var(--main) !important;
+        background-color: var(--main);
+
+        transition: all .3s;
+
+
+        &:hover {
+          transform: translate(0px, 4px);
+        }
+      }
+    }
+
+  }
+
+}
+
+.team-section {
+  background-color: var(--black);
+  display: flex;
+  align-items: center;
+  padding: 70px 0px 70px 0px;
+
+  .team-info {
+    background-color: var(--white);
+    margin: 20px 50px;
+    padding: 15px;
+    transition: all .5s ease-in-out;
+
+    .team-image {
+      border: 7px solid var(--main);
+      height: 90px;
+      width: 90px;
+    }
+
+    .team-content {
+      h5 {
+        font-weight: 600;
+      }
+
+      p {
+        font-size: 16px;
+      }
+    }
+
+    &:hover {
+      transform: translate(0px, -5px);
+    }
+  }
+}
+
+.roadmap-section {
+  background-color: var(--black);
+  display: flex;
+  align-items: center;
+  padding: 70px 0px 0px 0px;
+
+  .roadmap-info {
+    p {
+      color: var(--white);
+      font-size: 16px;
+      font-weight: 600;
+
+      span {
+        color: var(--main);
+      }
+    }
+  }
+}
+
+.gallery-section {
+  background-color: var(--black);
+  display: flex;
+  align-items: center;
+  padding: 70px 0px 0px 0px;
+
+
+  .gallery-swiper {
+    .gallery-content {
+      cursor: pointer;
+      border-radius: 14px;
+      padding: 6px;
+      background-color: var(--white);
+      transition: all 0.5s ease-in-out;
+
+      &:hover {
+        background-color: var(--main);
+      }
+    }
+  }
+}
+
+.product-section {
+  background-color: var(--black);
+  display: flex;
+  align-items: center;
+  padding: 70px 0px 0px 0px;
+
+  .product-info {
+    background-color: var(--white);
+    padding: 10px;
+    border-radius: 12px;
+
+    .product-logo {
+      height: 80px;
+      width: 80px;
+    }
+
+    h4 {
+      color: var(--black);
+      font-weight: 600;
+      font-size: 25px;
+    }
+  }
+}
+
+.collection-section {
+  background-color: var(--black);
+  display: flex;
+  align-items: center;
+  padding: 70px 0px 0px 0px;
+
+  .market-info {
+    background-color: var(--white);
+    margin: 20px 50px;
+    padding: 15px;
+    transition: all .5s ease-in-out;
+    align-items: center;
+
+    .market-image {
+      height: 90px;
+      width: 90px;
+      display: flex;
+      align-items: center;
+    }
+
+    .market-content {
+      h5 {
+        font-weight: 600;
+      }
+
+      p {
+        font-size: 16px;
+      }
+
+      a {
+        color: var(--black);
+        transition: all .5s ease-in-out;
+
+        &:hover {
+          color: var(--main);
+        }
+      }
+    }
+
+    &:hover {
+      transform: translate(0px, -5px);
+    }
+  }
+}
+
+.heading {
+  h2 {
+    color: var(--white);
+    font-weight: 700;
+    font-size: 50px;
+  }
+}
+
+
+.gallery-modal {
+  .modal-dialog {
+    .modal-content {
+      border-radius: 18px;
+      background-color: var(--black);
+
+      .modal-header {
+        .btn {
+          padding: 2px;
+          height: 35px;
+          width: 35px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background-color: var(--black);
+          border: none;
+        }
+      }
+
+      .modal-body {
+        .gallery-modal-content {
+          .gallery-image {
+            // height: 300px;
+            // width: 300px;
+            padding: 6px;
+            background-color: var(--white);
+            border-radius: 6px;
+          }
+
+          h5 {
+            color: var(--white);
+            font-weight: 600;
+          }
+
+          .trait-box {
+            border: 1px solid var(--main);
+            border-radius: 6px;
+            padding: 8px;
+
+            h6 {
+              color: var(--white);
+            }
+
+            p {
+              color: var(--main);
+            }
+
+          }
+        }
+      }
+    }
+  }
+
+}

@@ -1,0 +1,82 @@
+@import "./imports.scss";
+
+html {
+  height: 100%;
+  scroll-behavior: smooth !important;
+}
+
+#App {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Titillium;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: Titillium;
+  src: url(../assets/fonts/Titillium/TitilliumWeb-Light.ttf);
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: Titillium;
+  src: url(../assets/fonts/Titillium/TitilliumWeb-Regular.ttf);
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: Titillium;
+  src: url(../assets/fonts/Titillium/TitilliumWeb-SemiBold.ttf);
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: Titillium;
+  src: url(../assets/fonts/Titillium/TitilliumWeb-Bold.ttf);
+  font-weight: 700;
+}
+
+
+:root {
+  --white: #fff;
+  --black: #000;
+  --main: #D54F2A;
+  --block: #fffffff7;
+  --light-black: #141313;
+  --red: rgb(208, 13, 13);
+}
+
+.light {
+  --black: #faeeee;
+  --white: #1a1a1a;
+}
+
+.form_err {
+  color: var(--red);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+#filter-dropdown,
+#collection-dropdown {
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 2px;
+  }
+
+  ::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 5px var(--rafflor-black);
+    border-radius: 10px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--red);
+    border-radius: 10px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--red);
+  }
+
+}

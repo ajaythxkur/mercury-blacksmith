@@ -1,0 +1,285 @@
+.not-login-sec {
+    background-color: var(--black);
+    min-height: 79vh;
+    display: flex;
+    align-items: center;
+
+    .discord-login {
+        .btn {
+            background-color: var(--main);
+            border-color: var(--main) !important;
+            color: var(--white);
+            font-weight: 600;
+            font-size: 15px;
+        }
+    }
+}
+
+.logged-in-sec {
+    background-color: var(--black);
+    min-height: 79vh;
+
+    .quantum-logged-tabs {
+        .nav-tabs {
+            border: none;
+
+            .nav-link {
+                border-color: var(--main);
+                color: var(--white);
+                background-color: var(--black);
+                font-weight: 600;
+            }
+
+            .active {
+                background-color: var(--main);
+                border-color: var(--main) !important;
+            }
+        }
+
+        .connect-button {
+            a {
+                .btn {
+                    color: var(--white);
+                    font-weight: 600;
+                    border: none;
+                }
+            }
+        }
+
+        .tab-quantum {
+            border-color: var(--main) !important;
+            border-radius: 6px;
+
+            .tab-pane {
+                padding: 13px 0px;
+                color: var(--white);
+            }
+
+            .quantum-outer {
+                background-position: center center;
+                background-size: cover;
+                overflow: hidden;
+                background-repeat: no-repeat;
+                border: 1px solid var(--white);
+                margin-bottom: 15px;
+                border-radius: 3px;
+
+                .quantum-content-box {
+                    padding: 20px;
+
+                    h4 {
+                        font-weight: 700;
+                        font-size: 20px;
+                    }
+
+                    p {
+                        font-weight: 600;
+                    }
+
+                    .left {
+                        font-weight: 600;
+                    }
+
+                    .right {
+                        font-weight: 400;
+                    }
+
+                    .obtain-button {
+                        .btn {
+                            background-color: var(--main);
+                            font-weight: 600;
+                            color: var(--white);
+                            border-color: var(--main);
+                        }
+                    }
+                }
+            }
+
+
+        }
+    }
+}
+
+.quantum-claim-modal {
+    .modal-dialog {
+        .modal-content {
+            border-radius: 18px;
+            background-color: var(--light-black);
+
+            .modal-header {
+                .btn {
+                    padding: 2px;
+                    height: 35px;
+                    width: 35px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    background-color: var(--black);
+                    border: none;
+                }
+            }
+
+            .modal-body {
+                .quantum-apply {
+                    form {
+                        .form-floating {
+                            color: var(--white);
+                            font-weight: 600;
+
+
+                            .form-control {
+                                background-color: transparent;
+                                color: var(--white);
+                                font-weight: 600;
+                                font-size: 15px;
+                                box-shadow: none;
+                                outline: none;
+                            }
+
+                            .form-select {
+                                background-color: transparent;
+                                color: var(--white);
+                                font-weight: 600;
+
+                                option {
+                                    background-color: var(--black);
+                                    font-weight: 600;
+                                }
+                            }
+
+                        }
+
+                        .submit {
+                            .btn {
+                                color: var(--white);
+                                border-color: var(--main);
+                                font-weight: 600;
+                                background-color: var(--main);
+                            }
+                        }
+                    }
+                }
+
+                .quantum-claim-content {
+                    h5 {
+                        font-weight: 700;
+                        color: var(--white);
+                        font-size: 24px;
+                    }
+
+                    p {
+                        color: var(--white);
+                    }
+
+                    .claim-button {
+                        .btn {
+                            color: var(--white);
+                            font-weight: 600;
+                            border-color: var(--main);
+                            background-color: var(--main);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+}
+
+/* Profile page */
+.quantum-profile-inner-section {
+    background-color: var(--black);
+    padding: 70px 0px;
+    min-height: 79vh;
+
+    .profile-heading {
+        h1 {
+            font-size: 30px;
+            color: var(--white);
+            font-weight: 700;
+        }
+
+        .wallet-connect {
+            .btn {
+                border-color: var(--main);
+                color: var(--white);
+                background-color: var(--main);
+                font-weight: 600;
+            }
+        }
+    }
+
+    .profile-wrapper {
+        padding: 25px;
+        background-color: var(--white);
+        border-radius: 5px;
+        min-height: 160px;
+
+        .profile-box-content {
+            h5 {
+                color: var(--black);
+                font-weight: 700;
+            }
+
+            p {
+                font-weight: 600;
+
+                span {
+                    font-weight: 500;
+                }
+            }
+        }
+    }
+
+    .application-all {
+        h4 {
+            color: var(--white);
+            font-weight: 700;
+        }
+
+        .project-box {
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid var(--main);
+
+            p {
+                color: var(--white);
+                margin-bottom: 3px;
+                font-weight: 600;
+            }
+        }
+    }
+}
+
+//modal
+.wallet-modal {
+    .modal-dialog {
+        .modal-content {
+            border-radius: 18px;
+            background-color: var(--light-black);
+
+            .modal-header {
+                .btn {
+                    padding: 2px;
+                    height: 35px;
+                    width: 35px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    background-color: var(--black);
+                }
+            }
+
+            .modal-body {
+                .chain-selection {
+                    .btn {
+                        color: var(--white);
+                        font-weight: 600;
+                        text-transform: capitalize;
+                    }
+
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,321 @@
+.blockchain-choose-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.9)), url("/images/banner.png");
+    background-position: center center;
+    background-size: cover;
+    overflow: hidden;
+    min-height: 79vh;
+    display: flex;
+    align-items: center;
+    padding: 70px 0px;
+
+    .choose-one {
+        color: var(--white);
+        font-size: 45px;
+    }
+
+    .block-select {
+        background-color: var(--white);
+        padding: 18px 40px;
+        border-radius: 12px;
+
+        .block-img {
+            height: 50px;
+            width: 50px;
+        }
+
+        h4 {
+            color: var(--black);
+            font-weight: 600;
+        }
+    }
+}
+
+
+
+
+
+
+.rafflor-sec {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.9)), url("/images/banner.png");
+    background-position: center center;
+    background-size: cover;
+    overflow: hidden;
+    min-height: 77.4vh;
+    padding: 30px 0px;
+    border: 1px solid var(--rafflor-black);
+
+    h5 {
+        color: var(--white);
+    }
+
+    .wallet-connect {
+        .btn {
+            color: var(--white);
+            font-size: 14px;
+            border-color: var(--red) !important;
+        }
+    }
+
+    .dropdown-menu {
+        background-color: var(--rafflor-black);
+
+        .filter-options {
+            max-height: 150px;
+            overflow-y: scroll;
+            padding: 0px !important;
+            background-color: var(--rafflor-black);
+            transition: all 2s ease-in-out;
+            border-radius: 12px;
+
+            li {
+                cursor: pointer;
+
+                a {
+                    color: var(--white);
+                    font-size: 14px;
+                    padding: 8px 15px;
+                    border-radius: 9px;
+                    transition: all 0.2s ease-in-out;
+
+                    &:hover {
+                        background-color: var(--black);
+                    }
+                }
+            }
+        }
+
+        .wallet-options {
+            padding: 0px !important;
+            background-color: var(--rafflor-black);
+            transition: all 2s ease-in-out;
+            border-radius: 12px;
+
+            li {
+                cursor: pointer;
+
+                a {
+                    color: var(--white);
+                    font-size: 14px;
+                    padding: 8px 15px;
+                    transition: all 0.2s ease-in-out;
+                    border-radius: 4px;
+
+                    &:hover {
+                        background-color: var(--rafflor-black);
+                    }
+                }
+            }
+        }
+    }
+
+    .nav-tab-raffle {
+        border-color: var(--red);
+
+        .nav-link {
+            background-color: transparent;
+            border-color: var(--red) !important;
+            color: var(--white);
+            font-size: 15px;
+
+            &:not(.active) {
+                color: var(--white);
+                border: none;
+            }
+        }
+
+        .active {}
+    }
+
+    .raffle-content {
+        border-radius: 12px;
+        border-color: var(--rafflor-black) !important;
+
+        img {
+            border-top-left-radius: 12px;
+            border-top-right-radius: 12px;
+        }
+
+        .rafflor-data {
+            background-color: var(--rafflor-black);
+            border-bottom-left-radius: 12px;
+            border-bottom-right-radius: 12px;
+
+            h5 {
+                font-size: 16px;
+                font-weight: 700;
+                border-color: var(--red) !important;
+            }
+
+            .ppt {
+                p {
+                    font-weight: 700;
+                    color: var(--white);
+                    font-size: 15px;
+                }
+
+                span {
+                    color: var(--red);
+                    font-size: 17px;
+                    font-weight: 700;
+                }
+            }
+
+            .enter-raffle {
+                .clocker {
+                    span {
+                        font-weight: 700;
+                        color: var(--white);
+                    }
+                }
+
+                a {
+                    .btn {
+                        color: var(--white);
+                        font-size: 15px;
+                        font-weight: 600;
+                        border-radius: 12px;
+                        border-color: var(--red);
+                    }
+                }
+
+            }
+        }
+    }
+
+    .ticket-buy-section {
+        .btn {
+            border-color: var(--red) !important;
+        }
+
+        .form-control {
+            background-color: transparent;
+            box-shadow: none;
+            outline: none;
+            color: var(--white);
+            font-size: 14px;
+            border-color: var(--red);
+        }
+    }
+
+    .buy_btn {
+        color: var(--white);
+        border-color: var(--red) !important;
+
+        &:hover {
+            color: var(--white);
+        }
+    }
+
+    .detail-content {
+        h5 {
+            // font-size: 20px;
+            color: var(--white);
+        }
+
+        p {
+            color: var(--white);
+            font-size: 17px;
+        }
+    }
+
+
+}
+
+.not-connected {
+    border-color: var(--rafflor-black) !important;
+}
+
+.rafflor-modal {
+    .modal-dialog {
+        .modal-content {
+            border-radius: 18px;
+            background-color: var(--rafflor-black);
+
+            .modal-header {
+                .btn {
+                    padding: 2px;
+                    height: 35px;
+                    width: 35px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    background-color: var(--black);
+                }
+            }
+
+            .modal-body {
+                .btn {
+                    color: var(--white);
+                }
+            }
+
+            .filter-body {
+                h5 {
+                    color: var(--white);
+                    text-align: center;
+                }
+
+                p {
+                    color: var(--white);
+                }
+
+                #collection-dropdown {
+                    span {
+                        color: var(--black);
+                    }
+                }
+
+                .dropdown-menu {
+                    background-color: var(--rafflor-black);
+                    // width: 88%;
+
+                    .filter-options {
+                        max-height: 150px;
+                        overflow-y: scroll;
+                        padding: 0px !important;
+                        background-color: var(--rafflor-black);
+                        transition: all 2s ease-in-out;
+                        border-radius: 12px;
+
+                        li {
+                            cursor: pointer;
+
+                            a {
+                                color: var(--white);
+                                font-size: 14px;
+                                padding: 8px 15px;
+                                border-radius: 9px;
+                                transition: all 0.2s ease-in-out;
+
+                                &:hover {
+                                    background-color: var(--black);
+                                }
+                            }
+                        }
+                    }
+                }
+
+                .price-filter {
+                    .form-control {
+                        background-color: transparent;
+                        font-size: 14px;
+                        color: var(--white);
+
+                        &:focus {
+                            outline: none;
+                            box-shadow: none;
+                        }
+                    }
+                }
+            }
+
+            .modal-footer {
+                .btn {
+                    color: var(--white);
+                    border-color: var(--red) !important;
+                }
+            }
+        }
+    }
+
+}

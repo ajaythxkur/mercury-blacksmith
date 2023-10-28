@@ -1,0 +1,30 @@
+.rarity-checker-sec{
+    min-height: 77.4vh;
+    background: var(--black);
+    display: flex;
+    align-items: center;
+    h5{
+        color:var(--white)
+    }
+    #rar-form{
+        label{
+            color: var(--white);
+        }
+        .form-control{
+            background-color: transparent;
+            &:focus{
+                outline-color: var(--white) !important;
+                box-shadow: unset;
+                color: var(--white);
+                font-size: 14px;
+            }
+        }
+        .rarity-btn{
+            .btn{
+                color: var(--white);
+                border-color: var(--white);
+            }
+        }
+    }
+    
+}
